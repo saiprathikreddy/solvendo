@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.9828462515883101,
+  "expected_recall": 0.9381443298969072,
+  "expected_f1": 0.9599751784052125,
+  "how_you_measured": "Micro-averaged pair metrics on 2,500 sample A IDs using seeded 5-fold GroupKFold. Each outer threshold maximized F1 on 4-fold out-of-fold predictions inside the outer training set. Missed candidates were counted as false negatives. TP=1547, FP=27, FN=102. The deployment threshold was selected from pooled outer out-of-fold scores and the saved model was refit on all labeled A IDs."
+}

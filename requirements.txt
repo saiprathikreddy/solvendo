@@ -1,0 +1,9 @@
+cloudpickle==3.1.3
+joblib==1.6.0
+numpy==2.2.6
+psutil==7.2.2
+rapidfuzz==3.13.0
+scikit-learn==1.6.1
+scipy==1.15.3
+sparse-dot-topn==1.2.0
+threadpoolctl==3.8.0
